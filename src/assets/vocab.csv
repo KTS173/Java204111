@@ -1,0 +1,500 @@
+architecture (n),สถาปัตยกรรม
+abandon (v),ละทิ้ง
+accommodation (n),ที่พัก
+accommodate (v),จัดที่อยู่ให้
+addictive (adj),เสพติด
+abide by (phrv),ยอมปฏิบัติตาม
+automobile (n),รถยนต์
+architect (n),"ผู้สร้าง, สถาปนิก"
+abolish (v),"ล้มเลิก, ทำลาย"
+acceleration (n),"การเร่ง, การเพิ่มความเร็ว"
+accelerate (v),"เร่ง, เร่งให้เกิดขึ้น"
+appoint (v),"แต่งตั้ง, กำหนดวัน"
+appeal (n),"ร้องขอ, ขออุทรณ์"
+accountant (n),นักบัญชี
+amend (v),แก้ไข
+apprise (v),แจ้งข่าว
+appealing (adj),"ซึ่งดึงดูดใจ, มีเสน่ห์"
+assume (v),"สันนิษฐานเอาเอง, แสร้ง"
+adventure (n),การผจญภัย
+anticipate (v),คาดการณ์
+access (n),ทางเข้า
+analogy (n),การเปรียบเทียบ
+anarchy (n),อนาธิปไตย
+antagonism (n),การต่อต้าน
+arrogance (n),ความเย่อหยิ่ง
+agitate (v),"ปั่นป่วน, ปลุกระดม"
+acid rain (n),ฝนกรด
+aggregate (v),รวบรวม
+ancient (adj),โบราณกาล
+aggravate (v),ทำให้แย่ลง
+acquire (v),ได้มา
+acquisitive (adj),โลภ
+athlete (n),นักกีฬา
+adhere,"ติดแน่น, ยึดแน่น"
+avoidance (n),การเลี่ยง
+avoid (v),หลีกเลี่ยง
+acknowledge (adj),เป็นที่รับรู้
+absorb (v),ดูดซึม
+archeology (n),โบราณคดี
+anomaly (n),"ความแปลก, ความผิดปกติ"
+agriculture (n),วิชาการเกษตร
+adjoin (v),"ใกล้ชิด, ติดกับ"
+alliance (n),"สหพันธ์, พันธมิตร"
+antipathy (n),ความเกลียดชัง
+attitude (n),ทัศนคติ
+accumulate (v),"สะสม, พอกพูน"
+aversion (n),การยับยั้ง
+belief (n),ความเชื่อ
+bookworm (n),หนอนหนังสือ
+buddhism (n),ศาสนาพุทธ
+benefit (n),ผลประโยชน์
+business (n),ธุรกิจ
+behave (v),ประพฤติตัว
+barren (adj),"ไม่มีประโยชน์, แห้งแล้ง"
+belligerent (adj),เป็นปฏิปักษ์
+biology (n),วิชาชีววิทยา
+border (v),ตีขอบเขต
+broaden (v),"ทำให้กว้างขึ้น, ขยับขยาย"
+benefactor (n),ผู้อุปถัมภ์
+barrier (n),อุปสรรค
+barter,แลกเปลี่ยนสินค้า
+besiege (v),โอบล้อมด้วยศัตรู
+budget (n),งบประมาณ
+banish (v),เนรเทศ
+bestow (v),มอบให้
+byproduct (n),ผลพลอยได้
+broad (adj),กว้าง
+bleak (adj),โดยสิ้นหวัง
+bargain,ต่อรอง
+breeze (n),สายลมที่พัดเบา ๆ
+blizzard (n),พายุหิมะ
+belittle (v),"ดูถูก, ด้อยค่า"
+baseball (n),กีฬาเบสบอล
+basketball (n),บาสเกตบอล
+blemish (n),ตำหนิ
+clog (v),"ขวาง, กีดขวาง, อัดแน่นไปด้วย"
+complexion (n),ผิว
+coal (n),ถ่านหิน
+consumerism (n),บริโภคนิยม
+contaminate (v),ปนเปื้อน
+compress (v),บีบอัด
+comply (v),"เชื่อฟัง, ปฏิบัติตาม"
+catalogue (n),บัญชีรายชื่อ
+consensus (n),ความเห็นส่วนใหญ่
+centerpiece (n),ลักษณะหลักๆหรือสำคัญที่สุด
+consistent (adj),สอดคล้องกัน
+competition (n),กิจกรรมการแข่งขัน
+confront (v),เผชิญหน้า
+chemical (adj),ทางเคมี
+chronology (n),ตามลำดับเวลา
+collection (n),การเก็บรวบรวม
+calamity (n),เหตุการณ์ที่เลวร้าย
+comfortable (adj),สะดวกสบาย
+conduct (v),"จัดการ, นำ"
+canoeing (n),การพายเรือแคนู
+conquer (v),"พิชิต, เอาชนะ"
+conventional (adj),"ประเพณีนิยม, ธรรมดา"
+convenient (adj),เหมาะสม
+content (n),เนื้อหา
+contemplate (v),ครุ่นคิด
+confidential (adj),ที่เป็นความลับ
+contemporary (adj),ร่วมสมัย
+contradict (v),ขัดแย้ง
+court (n),ศาล
+contagion (n),"การติดโรค, การแพร่"
+compulsory (adj),"ที่จำเป็นต้องทำ, ที่บังคับ"
+convert (v),เปลี่ยน
+contract (n),สัญญา
+cycling (n),การขี่รถจักรยาน
+collaborate (v),ร่วมมือ
+convene (v),"ชุมนุมกัน, รวมตัวกัน"
+commute (v),ไปๆมาๆเสมอ
+convey (v),"สื่อสาร, ถ่ายทอด, ลำเลียง"
+conviction (n),ความเชื่อมั่น
+container ship (n),เรือคอนเทนเนอร์
+canal boat (n),เรือคลอง
+circumscribe (v),จำกัด
+contribute,มีส่วนช่วย
+civilian (n),พลเรือน
+consume (v),"ใช้, บริโภค"
+consumption (n),"การบริโภค, การใช้หมดไป"
+consumptive (adj),เกี่ยวกับการบริโภค
+contemptuous (adj),อย่างดูถูกผู้อื่น
+combustion (n),กระบวนการการเผาไหม้
+compensation (n),ค่าทดแทน
+correlate (v),"มีลักษณะร่วมกัน, สัมพันธ์กัน"
+craftsman (n),ช่างฝีมือ
+coincidence (n),การเกิดขึ้นพร้อมกัน
+corrode (v),กัดกร่อน
+charge (n),ค่าธรรมเนียม
+capture (v),จับตัว
+council (n),คณะกรรมการ
+categorize (v),จัดหมวดหมู่
+category (n),หมวด
+classification (n),การแบ่งประเภท-หมวดหมู่
+compelling (adj),ที่กระตุ้นความสนใจ
+coincide (v),เกิดขึ้นพร้อมกัน
+cuisine (n),ประเภทอาหาร
+clench (v),กำแน่น
+crispness (n),ความสดชื่น
+cast (v),"ขว้าง, เหวี่ยง"
+conceive (v),เข้าใจ
+conceptual (adj),ที่เกี่ยวกับกรอบความคิด
+conception (n),การเข้าใจ
+concept (n),"ความคิด, แนวคิด"
+circulate (v),"หมุนเวียน, ไหลเวียน"
+ceremony (n),"พิธี, พิธีการ"
+carve (v),แกะสลัก
+construction (n),"การสร้าง, การก่อสร้าง"
+cherish (v),รักและใส่ใจ
+certainly (adv),อย่างแน่นอน
+caution (n),การตักเตือน
+dawn (n),"การเริ่มขึ้น, รุ่งอรุณ"
+decision (n),การตัดสินใจ
+debris (n),ซากปรักหักพัง
+degree (n),"ความเข้มข้น, ระดับ"
+decapitate (v),ตัดหัว
+decorate (v),"ประดับประดา, ตกแต่ง"
+decoration (n),"การประดับประดา, เครื่องประดับ"
+decorative (adj),ซึ่งเป็นการประดับ-ตกแต่ง
+decorator (n),ช่างตกแต่ง
+deceptive (adj),"ซึ่งหลอกลวง, อย่างโกหก, ที่สร้างความหลงผิด"
+decompose,"เน่าเปื่อย, ย่อยสลาย"
+decree (v),พิพากษา
+dedicate (v),อุทิศ
+detain (v),กักขัง
+delicate (adj),ละเอียดอ่อน
+deliberate (adj),ซึ่งทำอย่างรอบคอบและตั้งใจ
+delegate (v),มอบให้ทำแทน
+demonstration (n),การสาธิต
+depict (v),"วาด, พรรณนา"
+destruction (n),"การทำลาย, วิธีการทำลาย"
+designer (n),นักออกแบบ
+defiant (adj),แสดงการท้าทาย
+dilemma (n),สภาวะลำบาก
+deform (v),ทำให้ผิดรูปผิดร่าง
+deferential (adj),ซึ่งแสดงความเคารพ
+deforestation (n),ตัดไม้ทำลายป่า
+diverse (adj),"ต่างๆนานา,หลากหลาย,แตกต่างกัน,มากมาย"
+distribute (v),แจกจ่าย
+disaster (n),"ภัยพิบัติ, ความหายนะ"
+diagnose (v),วินิจฉัย (ทางการแพทย์)
+driving licence (n),ใบขับขี่
+discharge (v),"ปลดออก, ขับออก"
+disclose (v),เปิดเผย
+duplicate (v),"ทำสำเนา, จำลอง"
+dull (adj),น่าเบื่อ
+disturb (v),รบกวน
+drought (n),ภัยแล้ง
+expand (v),ขยาย
+exciting (adj),ที่น่าตื่นเต้น
+equipment (n),"อุปกรณ์, เครื่องมือ"
+eject (v),"ขับไล่, ดันออกมา"
+equip (v),"ติดตั้ง, จัดให้มี"
+equally (adv),อย่างเท่าเทียมกัน
+eloquent (adj),มีวาทศิลป์
+elite (n),กลุ่มคนที่ร่ำรวยกว่าคนอื่น
+embrace (v),สวมกอด
+embarrass (v),ทำให้อาย
+entitle (v),ให้สิทธิ
+egocentric (adj),ซึ่งเห็นแก่ตัว
+energetic (adj),ซึ่งมีพลัง
+entrepreneur (n),ผู้ประกอบการ
+encourage (v),"ส่งเสริม, สนับสนุน"
+enhance (v),ปรับปรุงให้ดี
+encyclopedia (n),สารานุกรม
+engender (v),ก่อให้เกิด
+economy (adj),ที่ราคาถูกกว่า
+economics (n),วิชาเศรษฐศาสตร์
+economize (v),ประหยัด
+efficiency (n),ประสิทธิภาพ
+ecosystem (n),ระบบนิเวศน์
+evolution (n),วิวัฒนาการ
+evaluate (v),ประเมิน
+eventual (adj),เกิดขึ้นสุดท้าย
+evaporate (v),ระเหย
+epidemic (n),โรคระบาด
+erect (v),"ทำให้ตั้งขึ้น, สร้างขึ้น"
+eradicate (v),ถอนรากถอนโคน
+essentially (adv),โดยพื้นฐาน
+esteem (n),ความเคารพ
+extravagant (adj),ฟุ่มเฟือย
+exploit (v),เอาเปรียบ
+extradite (v),ส่งผู้ร้ายข้ามเแดน
+emerge (v),ปรากฎ
+expedition (n),"คณะเดินทาง, การเดินทาง"
+excavate,ขุดค้น
+exhibit (v),แสดง
+ethic (n),จริยธรรม
+famished (adj),หิวมาก
+fabricate (v),ปลอมแปลง
+favour (n),ความช่วยเหลือ
+fabulous (adj),เหลือเชื่อ
+faithful (adj),เชื่อถือได้
+federal (adj),เกี่ยวกับสหพันธรัฐ
+fossil fuel (n),เชื้อเพลิงฟอสซิล
+finding (n),ผลของการสืบค้น
+fidelity (n),ความภักดี
+firewood (n),"ฟืน,ไม้ที่ใช้ทำเป็นเชื้อเพลิง"
+finally (adv),ในที่สุด
+forbid (v),ห้าม
+forgiveness (n),การให้อภัย
+formulate (v),"สร้างขึ้น, คิดวิธี"
+freight train (n),รถไฟบรรทุกสินค้า
+fatigue (n),ความเหนื่อยล้า
+facilitate (v),อำนวยความสะดวก
+fatal (adj),ซึ่งทำให้ถึงตาย
+fictional (adj),"แต่งขึ้น, สมมติ"
+flight attendant (n),พนักงานต้อนรับบนเครื่องบิน
+fluctuate (v),ผันผวน
+fragrance (n),"กลิ่นหอม, ความหอม, น้ำหอม"
+fascinate (v),ทำให้สนใจ หลงใหล
+feminine (adj),เกี่ยวกับผู้หญิง
+fetish (n),"เครื่องราง, ของขลัง"
+founded (v),จัดตั้งขึ้น
+forecast (v),พยากรณ์
+fidelity (n),ความภักดี
+furnish (v),ตกแต่ง
+glisten (v),ส่องแสงระยิบระยับ
+government (n),รัฐบาล
+gracious (adj),ซึ่งมีมารยาท
+gamble (v),"พนัน, เสี่ยงโชค"
+geology (n),ธรณีวิทยา
+geography (n),ภูมิศาสตร์
+geometry (n),เรขาคณิต
+generate (v),ทำให้เกิด
+generation (n),"ยุค, รุ่น"
+gregarious (adj),"ชอบอยู่เป็นฝูง, ชอบสังคม"
+the greenhouse effect (n),ภาวะเรือนกระจก
+global warming (n),ภาวะโลกร้อน
+glamour (n),ความมีเสน่ห์
+growl (v),คำราม
+guardian (n),ผู้ดูแล
+hamper (v),"ขัดขวาง, สะกัดกั้น"
+humid (adj),ชื้น
+headquarters (n),สำนักงานใหญ่
+heaven (n),สวรรค์
+hereditary (adj),ถ่ายทอดทางพันธุกรรม
+history (n),วิชาประวัติศาสตร์
+homicide (n),ฆาตรกรรม
+hypothesis (n),สมมติฐาน
+hostile (adj),ซึ่งเป็นศัตรู
+humorous (adj),มีอารมณ์ขัน
+humble (adj),ถ่อมตัว
+haughty (adj),"ซึ่งทระนง, หยิ่งยโส"
+incontestable (adj),ที่โต้แย้งไม่ได้
+icky (adj),น่ารังเกียจ
+infect (v),"ติดโรค, ติดเชื้อ"
+inform (v),แจ้งให้ทราบ
+induce (v),"ชักชวน, ชักนำ"
+indeed (adv),อย่างแท้จริง
+illuminate (v),ชี้แจง
+incompatible (adj),เข้ากันไม่ได้
+inspect (v),ตรวจสอบ
+intense (adj),เข้มข้น
+intensity (n),"ความเข้มข้น, ความรุนแรง"
+incorporate (v),รวมเข้าด้วยกัน
+interview (n),การสัมภาษณ์
+intricate (adj),ซับซ้อน
+interfere (v),"แทรก, ขัดขวาง"
+inevitable (adj),เลี่ยงไม่ได้
+intensive (adj),"เข้มข้น, ละเอียด"
+intact (adj),ซึ่งไม่เสียหาย
+inclination (n),การเอียง
+incentive (n),สิ่งกระตุ้น
+intuitive (adj),โดยสัญชาตญาณ
+innovative (adj),เกี่ยวกับการปรับปรุงใหม่
+insight (n),ความเข้าใจลึกซึ้ง
+isolate (v),แยกตัว
+interpret (v),"แปล, ตีความ"
+interpose (v),"แทรก, คั่นกลาง,ขวาง"
+insufficient (adj),ขาดแคลน
+indulge (v),ยอมตามใจ
+intestine (n.),ลำไส้
+impartial (adj),ยุติธรรม
+immigrate (v),"อพยพ (จากต่างประเทศ) ,เข้ามาอยู่ในถิ่นใหม่"
+imminent (adj),ซึ่งใกล้จะเกิดขึ้น
+image (n),ภาพ
+imagine (v),"นึกคิด, ไตร่ตรอง, จินตนาการ"
+imagination (n),"การไตร่ตรอง, การจินตนาการ"
+impose (v),กำหนด
+immense (adj),"ใหญ่โต, กว้างใหญ่, มากมาย"
+impair (v),ทำให้แย่ลง
+irritate (v),ทำให้ระคายเคือง
+irrelevant (adj),ไม่เกี่ยวข้อง
+jeopardize (v),"เป็นอันตรายต่อ,เป็นภัยต่อ"
+job (n),งาน
+jostle for (phrv),"ต่อสู้กันเพื่อ, แก่งแย่งกันเพื่อ, ผลักกัน, กระแทกกันเพื่อ"
+jogging (v),วิ่งออกกำลังกาย
+justify (v),ให้เหตุผล
+laden (adj),"มีภาระหนัก,บรรจุของไว้มาก"
+legitimate (adj),ถูกกฎหมาย
+landfill (n),"หลุมฝังกลบ, การฝังกลบ"
+latitude (n),"เส้นรุ้ง,เส้นละติจูด"
+leadership (n),ความเป็นผู้นำ
+license (n),ใบอนุญาต
+liberate (v),ปล่อยให้เป็นอิสระ
+likeness (n),ความเหมือนกัน
+lifeboat (n),เรือชูชีพ
+livestock (n),ปศุสัตว์
+lengthen (v),ทำให้ยาว
+lucrative (adj),"มีกำไร,ร่ำรวย"
+lubricant (n),สารหล่อลื่น
+merchandise (n),สินค้า
+marked (adj),"เด่นชัด, ชัดเจน"
+magnify (v),"ขยาย, เพิ่มขนาด"
+management (n),การจัดการ
+manuscript (n),ต้นฉบับ
+manipulate (v),"จัดการ, ปรับให้เหมาะสม (เพื่อหวังผลอย่างใดอย่างหนึ่ง)"
+mathematics (n),วิชาคณิตศาสตร์
+magnanimous (adj),"ใจบุญ, เอื้อเฟื้อ, ใจกว้าง"
+manufacture (v),"ผลิตด้วยเครื่องจักร,"
+meditate (v),ทำสมาธิ
+minute (n),นาที
+mysterious (adj),ลี้ลับ
+mystery (n),"ความลึกลับ, เงื่อนงำ"
+mutual (adj),"ร่วมกัน, ซึ่งกันและกัน"
+multiply,เพิ่มจำนวน
+motivate (v),กระตุ้น
+mortify (v),"ทำให้อาย, ลบหลู่"
+necessitate,ทำให้จำเป็น
+nobility (n),ความสูงส่ง
+nourish (v),บำรุงเลี้ยงดู
+notion (n),ความคิด
+nervous (adj),"ประหม่า, กระวนกระวาย"
+neglect (v),"เพิกเฉย, ไม่ใส่ใจ, ละเลย"
+narrative (n),"เรื่องเล่า, การเล่าเรื่อง"
+navigate (v),"หาเส้นทาง, หาตำแหน่ง, นำทาง"
+nutrition (n),สารอาหาร
+orbit (n),วิถีโคจร
+oblige (v),บังคับ
+observe (v),สังเกตการณ์
+obscure (adj),คลุมเครือ
+occur (v),เกิดขึ้น
+ocean (n),มหาสมุทร
+occupation (n),อาชีพ
+offering (n),ของถวาย (ทางศาสนา)
+operation (n),"การดำเนินการ, การผ่าตัด"
+optimistic (adj),โดยคาดหวังสิ่งที่ดี
+omit (v),ละเลยไป
+oxygen (n),ออกซิเจน
+originate (v),"เริ่มต้นขึ้น, กำเนิดขึ้น"
+participate (v),เข้าร่วม
+perplex (v),งุนงง
+pedestrian (n),"คนเดินเท้า, คนเดินถนน"
+permit (v),อนุญาต
+perform (v),ปฏิบัติหน้าที่
+perceive (v),รับรู้
+pitch (n),สนามแข่งขัน
+physicist (n),นักฟิสิกส์
+platform (n),"ชานชาลา,เวที"
+pleasure (n),ความปิติยินดี
+plod (v),เดินก้าวเท้าหนักๆ
+plunder (v),ขโมย
+prescribe (v),สั่งจ่ายยา
+preserve (v),"ทำให้คงอยู่, ถนอมอาหาร"
+preservative (n),"วัตถุกันเสีย, สารกันเสีย"
+prevail (v),มีอำนาจเหนือ
+principle (n),หลักปฏิบัติ
+private sector (n),ภาคเอกชน
+probe (v),"พิสูจน์, ตรวจสอบ"
+products (n),ผลิตภัณฑ์
+proficiency (adj),"ชำนาญ, ช่ำชอง"
+proceed (v),ดำเนินการ
+profit-making (n),การสร้างผลกำไร
+prohibit (v),ห้าม
+procedure (n),ขั้นตอน
+propose (v),เสนอ
+polish (n),"การขัดเกลา, ความเงางาม"
+poll (n),การสำรวจความคิดเห็นจากคนจำนวนมาก
+postpone (v),เลื่อนออกไป
+politics (n),การเมือง
+psychologist,นักจิตวิทยา
+questionnaire (n),แบบสอบถาม
+qualify (v),มีคุณสมบัติ
+quote (v),"อ้างอิง, ยกคำพูด, คัดลอกจาก"
+queer (adj),แปลกประหลาด
+realistic (adj),"ซึ่งปฏิบัติได้จริง, ซึ่งสมเหตุสมผล"
+rebel (n),"ผู้ก่อกบฏ, คนขัดขืน"
+refine (v),กลั่น
+restriction (n),"การจำกัด, การห้าม, ข้อห้าม"
+restrict (v),"จำกัด, ห้าม"
+rectify (v),แก้ไขให้ถูก
+recreation (n),"สันทนาการ, นันทนาการ"
+recruit (n),สมาชิกใหม่
+recede (v),ถดถอย
+response (n),การตอบสนอง
+recycle (v),นำกลับมาใช้อีก
+regression (n),ความถดถอย
+regulate (v),ควบคุม
+regardless (adv.),"โดยไม่คำนึงถึง,"
+release (v),"ปลดปล่อย, ออกวางจำหน่าย"
+relieve (v),บรรเทา
+reliable (adj),น่าเชื่อถือ
+repel,ขับไล่
+researcher (n),นักวิจัย
+revolution (n),การปฏิวัติ
+ripe (adj),"สุก, เจริญเต็มที่"
+rodent (n),สัตว์พวกหนู
+rowboat (n),เรือพาย
+rot (v),เน่าเปื่อย
+satisfy (v),"ทำให้พอใจ, ตอบสนองความต้องการ"
+secretary (n),เลขานุการ
+settle,"ตั้งรกราก, เข้ามาอาศัยอยู่"
+site (n),"สถานที่, ที่ตั้ง"
+slander (n),คำพูดให้ร้าย
+shipment (n),การส่งสินค้า
+signify (v),มีความหมาย
+soil (n),ดิน
+stimulate (v),กระตุ้น
+statistic (n),"สถิติ,ข้อมูล,ข้อเท็จจริงเป็นตัวเลข"
+statistical (adj),ซึ่งเป็นสถิติ
+stadium (n),สนามกีฬา
+startle (v),"ตกใจ, สะดุ้ง"
+restrain (v),"ยับยั้ง, ควบคุม"
+specialist (n),ผู้ชำนาญเฉพาะทาง
+special offer (n),ข้อเสนอพิเศษ
+sponsor (n),"ผู้อุปถัมภ์, ผู้ส่งเสริม"
+spring up (phrv),"ปรากฏ, โผล่ขึ้นมา, กระโดดขึ้น"
+spirit (n),"วิญญาณ, จิตใจ"
+spectacular (adj),น่าตื่นเต้น
+squash (v),เบียดเสียด
+sufficiently (adv),อย่างเพียงพอ
+submission (n),"การยอม,การจำนน,การยอมแพ้"
+submerge (v),จุ่มลงในน้ำ
+supervision (n),การดูแลตรวจตรา
+supervise (v),"ตรวจตรา, ดูแล"
+supplement (n),ส่วนเพิ่มเติม
+survey (n),การสำรวจ
+subway (n),รถไฟใต้ดิน
+suspend (v),"เลื่อน, ยกเลิกชั่วคราว"
+synagogue (n),โบสถ์ของศาสนายิว
+sympathise (v),เห็นอกเห็นใจ
+soar,"พุ่งสูง, ทะยาน"
+solar panels (n),แผงเซลล์แสงอาทิตย์
+smuggle (v),ลักลอบนำเข้า
+terminate (v),สิ้นสุด
+temporary (adj),ชั่วคราว
+tranquil (adj),สงบสุข
+transform (v),"เปลี่ยนรูปร่าง, เปลี่ยนแปลง"
+trainee (n),ผู้ได้รับการฝึกหัด
+training (n),การอบรม
+tricky (adj),"ยาก, มีเล่ห์เหลี่ยม"
+underline (v),เน้นความสำคัญ
+underground (adj),"ที่อยู่ใต้ดิน, ที่อยู่ชั้นใต้ดิน"
+urban (adj),"เกี่ยวกับเมือง, เป็นลักษณะของเมือง"
+urbanite (n),"ชาวเมือง, คนเมือง"
+variety (n),ประเภท ชนิด หรือลักษณะ
+vantage point (n),ฐานะหรือตำแหน่งซึ่งได้เปรียบ
+vaccinate (v),ฉีดวัคซีน
+vent (n),"ช่องลม, ช่องระบายอากาศ, ท่อแอร์"
+visual arts (n),ทัศนศิลป์
+violate (v),"ฝ่าฝืน, ละเมิด"
+volunteer (n),อาสาสมัคร
+voluntary (adj),โดยสมัครใจ
+waive (v),สละสิทธิ์
+wind tunnel (n),อุโมงค์ลม
+withhold,"ระงับ, ไม่อนุมัติ"
+wreckage (n),ซากปรักหักพัง
+well-being (n),ความเป็นอยู่ดี
